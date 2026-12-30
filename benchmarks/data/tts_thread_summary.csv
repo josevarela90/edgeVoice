@@ -1,0 +1,7 @@
+config,median_ms,cpu_percent,max_rtf
+Automatic,517,537,0.192
+1 thread,1550,99,0.548
+2 threads,892,193,0.307
+2 threads no spin,918,181,0.311
+3 threads no spin,682,247,0.235
+4 threads,538,369,0.187

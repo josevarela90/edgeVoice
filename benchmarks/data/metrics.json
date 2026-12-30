@@ -1,0 +1,1309 @@
+{
+  "transport": {
+    "source": "Envíos!A6:P69; underlying F20–F34 TXT records in Registros",
+    "n": 64,
+    "class_counts": {
+      "Envío íntegro": 50,
+      "Abortado": 1,
+      "Desbordamiento": 3,
+      "Desconexión": 7,
+      "Omitido": 3
+    },
+    "intact_fraction": 0.78125,
+    "intact_first_tx_ms": {
+      "n": 50,
+      "min": 13,
+      "median": 16.0,
+      "mean": 15.82,
+      "p95_nearest_rank": 19,
+      "max": 21
+    },
+    "intact_drain_ms": {
+      "n": 50,
+      "min": 12,
+      "median": 15.0,
+      "mean": 168.12,
+      "p95_nearest_rank": 1557,
+      "max": 2935
+    },
+    "intact_payload_bytes": {
+      "n": 50,
+      "min": 80128,
+      "median": 177920.0,
+      "mean": 196556.8,
+      "p95_nearest_rank": 359680,
+      "max": 447744
+    },
+    "intact_payload_sum_bytes": 9827840,
+    "classification": "DONE + produced=queued=sent, lost=0, overflow=0, aborted=0",
+    "limitations": "Mixed evolving firmware and deliberate fault/noise tests, not deployment reliability. First TX/drain endpoint timings are not whole pipeline response latency."
+  },
+  "capture": {
+    "source": "Capturas!A6:K91",
+    "n": 86,
+    "consistent_pcm_accounting": 86,
+    "duration_ms": {
+      "n": 86,
+      "min": 1928,
+      "median": 4584.0,
+      "mean": 5719.069767441861,
+      "p95_nearest_rank": 12616,
+      "max": 16000
+    },
+    "stop_reason_counts": {
+      "VAD_SILENCE": 84,
+      "MAX_DURATION": 2
+    },
+    "preroll_ms": 1000,
+    "limitations": "Accounting consistency is not ASR correctness or acoustic quality; captures and transmissions differ."
+  },
+  "microphones": {
+    "source": "Micrófonos!A6:K351; F06–F08",
+    "n": 346,
+    "per_channel": {
+      "AUDIO": 74,
+      "MIC0": 136,
+      "MIC1": 136
+    },
+    "nonzero_clip_observations": 0,
+    "peak_max": 7132,
+    "limitations": "Sampled block summaries; not a validated SNR or WER corpus."
+  },
+  "afe_backlog": {
+    "F10": {
+      "source": "F10 raw log in Registros",
+      "n_snapshots": 24,
+      "backlog_ms": {
+        "n": 24,
+        "min": 384,
+        "median": 4064.0,
+        "mean": 4037.3333333333335,
+        "p95_nearest_rank": 7072,
+        "max": 7360
+      },
+      "ringbuffer_full_warnings": 96,
+      "points": [
+        {
+          "line": 168,
+          "time_ms": 4430,
+          "backlog_ms": 384
+        },
+        {
+          "line": 169,
+          "time_ms": 7490,
+          "backlog_ms": 736
+        },
+        {
+          "line": 170,
+          "time_ms": 10100,
+          "backlog_ms": 1088
+        },
+        {
+          "line": 172,
+          "time_ms": 13710,
+          "backlog_ms": 1600
+        },
+        {
+          "line": 180,
+          "time_ms": 16490,
+          "backlog_ms": 1920
+        },
+        {
+          "line": 185,
+          "time_ms": 19350,
+          "backlog_ms": 2304
+        },
+        {
+          "line": 190,
+          "time_ms": 21360,
+          "backlog_ms": 2496
+        },
+        {
+          "line": 195,
+          "time_ms": 23530,
+          "backlog_ms": 2752
+        },
+        {
+          "line": 201,
+          "time_ms": 26330,
+          "backlog_ms": 3072
+        },
+        {
+          "line": 206,
+          "time_ms": 29120,
+          "backlog_ms": 3424
+        },
+        {
+          "line": 212,
+          "time_ms": 31440,
+          "backlog_ms": 3648
+        },
+        {
+          "line": 217,
+          "time_ms": 33770,
+          "backlog_ms": 3904
+        },
+        {
+          "line": 223,
+          "time_ms": 36640,
+          "backlog_ms": 4224
+        },
+        {
+          "line": 229,
+          "time_ms": 39440,
+          "backlog_ms": 4512
+        },
+        {
+          "line": 234,
+          "time_ms": 41600,
+          "backlog_ms": 4800
+        },
+        {
+          "line": 241,
+          "time_ms": 44070,
+          "backlog_ms": 5120
+        },
+        {
+          "line": 246,
+          "time_ms": 46230,
+          "backlog_ms": 5376
+        },
+        {
+          "line": 251,
+          "time_ms": 48550,
+          "backlog_ms": 5632
+        },
+        {
+          "line": 258,
+          "time_ms": 51120,
+          "backlog_ms": 5952
+        },
+        {
+          "line": 264,
+          "time_ms": 53840,
+          "backlog_ms": 6240
+        },
+        {
+          "line": 269,
+          "time_ms": 56010,
+          "backlog_ms": 6496
+        },
+        {
+          "line": 274,
+          "time_ms": 58170,
+          "backlog_ms": 6784
+        },
+        {
+          "line": 280,
+          "time_ms": 60640,
+          "backlog_ms": 7072
+        },
+        {
+          "line": 285,
+          "time_ms": 63040,
+          "backlog_ms": 7360
+        }
+      ]
+    },
+    "F11": {
+      "source": "F11 raw log in Registros",
+      "n_snapshots": 31,
+      "backlog_ms": {
+        "n": 31,
+        "min": 0,
+        "median": 0,
+        "mean": 10.32258064516129,
+        "p95_nearest_rank": 32,
+        "max": 32
+      },
+      "ringbuffer_full_warnings": 0,
+      "points": [
+        {
+          "line": 168,
+          "time_ms": 3786,
+          "backlog_ms": 0
+        },
+        {
+          "line": 169,
+          "time_ms": 5786,
+          "backlog_ms": 32
+        },
+        {
+          "line": 170,
+          "time_ms": 7786,
+          "backlog_ms": 0
+        },
+        {
+          "line": 171,
+          "time_ms": 9786,
+          "backlog_ms": 32
+        },
+        {
+          "line": 172,
+          "time_ms": 11786,
+          "backlog_ms": 0
+        },
+        {
+          "line": 173,
+          "time_ms": 13786,
+          "backlog_ms": 0
+        },
+        {
+          "line": 174,
+          "time_ms": 15786,
+          "backlog_ms": 0
+        },
+        {
+          "line": 175,
+          "time_ms": 17786,
+          "backlog_ms": 32
+        },
+        {
+          "line": 176,
+          "time_ms": 19786,
+          "backlog_ms": 0
+        },
+        {
+          "line": 177,
+          "time_ms": 21786,
+          "backlog_ms": 32
+        },
+        {
+          "line": 178,
+          "time_ms": 23786,
+          "backlog_ms": 0
+        },
+        {
+          "line": 179,
+          "time_ms": 25786,
+          "backlog_ms": 0
+        },
+        {
+          "line": 180,
+          "time_ms": 27786,
+          "backlog_ms": 0
+        },
+        {
+          "line": 181,
+          "time_ms": 29786,
+          "backlog_ms": 32
+        },
+        {
+          "line": 182,
+          "time_ms": 31786,
+          "backlog_ms": 0
+        },
+        {
+          "line": 183,
+          "time_ms": 33786,
+          "backlog_ms": 32
+        },
+        {
+          "line": 184,
+          "time_ms": 35786,
+          "backlog_ms": 0
+        },
+        {
+          "line": 185,
+          "time_ms": 37786,
+          "backlog_ms": 0
+        },
+        {
+          "line": 186,
+          "time_ms": 39786,
+          "backlog_ms": 0
+        },
+        {
+          "line": 187,
+          "time_ms": 41786,
+          "backlog_ms": 32
+        },
+        {
+          "line": 188,
+          "time_ms": 43786,
+          "backlog_ms": 0
+        },
+        {
+          "line": 189,
+          "time_ms": 45786,
+          "backlog_ms": 32
+        },
+        {
+          "line": 190,
+          "time_ms": 47786,
+          "backlog_ms": 0
+        },
+        {
+          "line": 191,
+          "time_ms": 49786,
+          "backlog_ms": 0
+        },
+        {
+          "line": 193,
+          "time_ms": 51786,
+          "backlog_ms": 0
+        },
+        {
+          "line": 195,
+          "time_ms": 53786,
+          "backlog_ms": 32
+        },
+        {
+          "line": 196,
+          "time_ms": 55786,
+          "backlog_ms": 0
+        },
+        {
+          "line": 198,
+          "time_ms": 57786,
+          "backlog_ms": 32
+        },
+        {
+          "line": 199,
+          "time_ms": 59786,
+          "backlog_ms": 0
+        },
+        {
+          "line": 200,
+          "time_ms": 61786,
+          "backlog_ms": 0
+        },
+        {
+          "line": 201,
+          "time_ms": 63786,
+          "backlog_ms": 0
+        }
+      ]
+    },
+    "F12": {
+      "source": "F12 raw log in Registros",
+      "n_snapshots": 29,
+      "backlog_ms": {
+        "n": 29,
+        "min": 0,
+        "median": 0,
+        "mean": 11.03448275862069,
+        "p95_nearest_rank": 32,
+        "max": 32
+      },
+      "ringbuffer_full_warnings": 0,
+      "points": [
+        {
+          "line": 169,
+          "time_ms": 3790,
+          "backlog_ms": 0
+        },
+        {
+          "line": 170,
+          "time_ms": 5790,
+          "backlog_ms": 32
+        },
+        {
+          "line": 171,
+          "time_ms": 7790,
+          "backlog_ms": 0
+        },
+        {
+          "line": 172,
+          "time_ms": 9790,
+          "backlog_ms": 32
+        },
+        {
+          "line": 173,
+          "time_ms": 11790,
+          "backlog_ms": 0
+        },
+        {
+          "line": 174,
+          "time_ms": 13790,
+          "backlog_ms": 0
+        },
+        {
+          "line": 175,
+          "time_ms": 15790,
+          "backlog_ms": 0
+        },
+        {
+          "line": 177,
+          "time_ms": 17790,
+          "backlog_ms": 32
+        },
+        {
+          "line": 178,
+          "time_ms": 19790,
+          "backlog_ms": 0
+        },
+        {
+          "line": 180,
+          "time_ms": 21790,
+          "backlog_ms": 32
+        },
+        {
+          "line": 181,
+          "time_ms": 23790,
+          "backlog_ms": 0
+        },
+        {
+          "line": 183,
+          "time_ms": 25790,
+          "backlog_ms": 0
+        },
+        {
+          "line": 185,
+          "time_ms": 27790,
+          "backlog_ms": 0
+        },
+        {
+          "line": 187,
+          "time_ms": 29790,
+          "backlog_ms": 32
+        },
+        {
+          "line": 188,
+          "time_ms": 31790,
+          "backlog_ms": 0
+        },
+        {
+          "line": 189,
+          "time_ms": 33790,
+          "backlog_ms": 32
+        },
+        {
+          "line": 190,
+          "time_ms": 35790,
+          "backlog_ms": 0
+        },
+        {
+          "line": 192,
+          "time_ms": 37790,
+          "backlog_ms": 0
+        },
+        {
+          "line": 194,
+          "time_ms": 39790,
+          "backlog_ms": 0
+        },
+        {
+          "line": 196,
+          "time_ms": 41790,
+          "backlog_ms": 32
+        },
+        {
+          "line": 198,
+          "time_ms": 43790,
+          "backlog_ms": 0
+        },
+        {
+          "line": 200,
+          "time_ms": 45790,
+          "backlog_ms": 32
+        },
+        {
+          "line": 202,
+          "time_ms": 47790,
+          "backlog_ms": 0
+        },
+        {
+          "line": 204,
+          "time_ms": 49790,
+          "backlog_ms": 0
+        },
+        {
+          "line": 206,
+          "time_ms": 51790,
+          "backlog_ms": 0
+        },
+        {
+          "line": 207,
+          "time_ms": 53790,
+          "backlog_ms": 32
+        },
+        {
+          "line": 209,
+          "time_ms": 55790,
+          "backlog_ms": 0
+        },
+        {
+          "line": 210,
+          "time_ms": 57790,
+          "backlog_ms": 32
+        },
+        {
+          "line": 211,
+          "time_ms": 59790,
+          "backlog_ms": 0
+        }
+      ]
+    },
+    "F33": {
+      "source": "F33 raw log in Registros",
+      "n_snapshots": 45,
+      "backlog_ms": {
+        "n": 45,
+        "min": 0,
+        "median": 0,
+        "mean": 15.644444444444444,
+        "p95_nearest_rank": 32,
+        "max": 32
+      },
+      "ringbuffer_full_warnings": 0,
+      "points": [
+        {
+          "line": 156,
+          "time_ms": 4999,
+          "backlog_ms": 32
+        },
+        {
+          "line": 167,
+          "time_ms": 7009,
+          "backlog_ms": 32
+        },
+        {
+          "line": 170,
+          "time_ms": 9009,
+          "backlog_ms": 32
+        },
+        {
+          "line": 173,
+          "time_ms": 11009,
+          "backlog_ms": 32
+        },
+        {
+          "line": 175,
+          "time_ms": 13009,
+          "backlog_ms": 0
+        },
+        {
+          "line": 178,
+          "time_ms": 15009,
+          "backlog_ms": 0
+        },
+        {
+          "line": 180,
+          "time_ms": 17009,
+          "backlog_ms": 0
+        },
+        {
+          "line": 181,
+          "time_ms": 19069,
+          "backlog_ms": 32
+        },
+        {
+          "line": 187,
+          "time_ms": 21079,
+          "backlog_ms": 0
+        },
+        {
+          "line": 189,
+          "time_ms": 23079,
+          "backlog_ms": 32
+        },
+        {
+          "line": 190,
+          "time_ms": 25079,
+          "backlog_ms": 0
+        },
+        {
+          "line": 192,
+          "time_ms": 27089,
+          "backlog_ms": 0
+        },
+        {
+          "line": 202,
+          "time_ms": 29089,
+          "backlog_ms": 32
+        },
+        {
+          "line": 208,
+          "time_ms": 31089,
+          "backlog_ms": 32
+        },
+        {
+          "line": 214,
+          "time_ms": 33089,
+          "backlog_ms": 32
+        },
+        {
+          "line": 222,
+          "time_ms": 35089,
+          "backlog_ms": 0
+        },
+        {
+          "line": 225,
+          "time_ms": 37089,
+          "backlog_ms": 0
+        },
+        {
+          "line": 226,
+          "time_ms": 39089,
+          "backlog_ms": 0
+        },
+        {
+          "line": 227,
+          "time_ms": 41149,
+          "backlog_ms": 32
+        },
+        {
+          "line": 231,
+          "time_ms": 43149,
+          "backlog_ms": 0
+        },
+        {
+          "line": 237,
+          "time_ms": 45149,
+          "backlog_ms": 32
+        },
+        {
+          "line": 239,
+          "time_ms": 47169,
+          "backlog_ms": 0
+        },
+        {
+          "line": 240,
+          "time_ms": 49239,
+          "backlog_ms": 0
+        },
+        {
+          "line": 247,
+          "time_ms": 51369,
+          "backlog_ms": 32
+        },
+        {
+          "line": 251,
+          "time_ms": 53369,
+          "backlog_ms": 0
+        },
+        {
+          "line": 253,
+          "time_ms": 55439,
+          "backlog_ms": 32
+        },
+        {
+          "line": 260,
+          "time_ms": 57559,
+          "backlog_ms": 32
+        },
+        {
+          "line": 262,
+          "time_ms": 59569,
+          "backlog_ms": 0
+        },
+        {
+          "line": 275,
+          "time_ms": 61619,
+          "backlog_ms": 32
+        },
+        {
+          "line": 278,
+          "time_ms": 63629,
+          "backlog_ms": 0
+        },
+        {
+          "line": 280,
+          "time_ms": 65629,
+          "backlog_ms": 0
+        },
+        {
+          "line": 290,
+          "time_ms": 67719,
+          "backlog_ms": 32
+        },
+        {
+          "line": 292,
+          "time_ms": 69729,
+          "backlog_ms": 0
+        },
+        {
+          "line": 294,
+          "time_ms": 71799,
+          "backlog_ms": 0
+        },
+        {
+          "line": 295,
+          "time_ms": 73799,
+          "backlog_ms": 32
+        },
+        {
+          "line": 307,
+          "time_ms": 75799,
+          "backlog_ms": 0
+        },
+        {
+          "line": 313,
+          "time_ms": 77799,
+          "backlog_ms": 32
+        },
+        {
+          "line": 321,
+          "time_ms": 79799,
+          "backlog_ms": 0
+        },
+        {
+          "line": 324,
+          "time_ms": 81799,
+          "backlog_ms": 32
+        },
+        {
+          "line": 326,
+          "time_ms": 83799,
+          "backlog_ms": 0
+        },
+        {
+          "line": 328,
+          "time_ms": 85879,
+          "backlog_ms": 32
+        },
+        {
+          "line": 335,
+          "time_ms": 87899,
+          "backlog_ms": 32
+        },
+        {
+          "line": 336,
+          "time_ms": 89909,
+          "backlog_ms": 0
+        },
+        {
+          "line": 346,
+          "time_ms": 91909,
+          "backlog_ms": 32
+        },
+        {
+          "line": 348,
+          "time_ms": 93909,
+          "backlog_ms": 0
+        }
+      ]
+    },
+    "F34": {
+      "source": "F34 raw log in Registros",
+      "n_snapshots": 66,
+      "backlog_ms": {
+        "n": 66,
+        "min": 0,
+        "median": 0.0,
+        "mean": 11.151515151515152,
+        "p95_nearest_rank": 32,
+        "max": 32
+      },
+      "ringbuffer_full_warnings": 0,
+      "points": [
+        {
+          "line": 38,
+          "time_ms": 5007,
+          "backlog_ms": 32
+        },
+        {
+          "line": 49,
+          "time_ms": 7017,
+          "backlog_ms": 32
+        },
+        {
+          "line": 52,
+          "time_ms": 9097,
+          "backlog_ms": 0
+        },
+        {
+          "line": 59,
+          "time_ms": 11107,
+          "backlog_ms": 0
+        },
+        {
+          "line": 62,
+          "time_ms": 13197,
+          "backlog_ms": 0
+        },
+        {
+          "line": 70,
+          "time_ms": 15197,
+          "backlog_ms": 0
+        },
+        {
+          "line": 72,
+          "time_ms": 17207,
+          "backlog_ms": 0
+        },
+        {
+          "line": 73,
+          "time_ms": 19267,
+          "backlog_ms": 32
+        },
+        {
+          "line": 74,
+          "time_ms": 21267,
+          "backlog_ms": 0
+        },
+        {
+          "line": 81,
+          "time_ms": 23347,
+          "backlog_ms": 32
+        },
+        {
+          "line": 83,
+          "time_ms": 25427,
+          "backlog_ms": 32
+        },
+        {
+          "line": 96,
+          "time_ms": 27427,
+          "backlog_ms": 0
+        },
+        {
+          "line": 98,
+          "time_ms": 29427,
+          "backlog_ms": 0
+        },
+        {
+          "line": 105,
+          "time_ms": 31427,
+          "backlog_ms": 32
+        },
+        {
+          "line": 110,
+          "time_ms": 33427,
+          "backlog_ms": 0
+        },
+        {
+          "line": 113,
+          "time_ms": 35497,
+          "backlog_ms": 0
+        },
+        {
+          "line": 119,
+          "time_ms": 37507,
+          "backlog_ms": 0
+        },
+        {
+          "line": 121,
+          "time_ms": 39507,
+          "backlog_ms": 0
+        },
+        {
+          "line": 127,
+          "time_ms": 41507,
+          "backlog_ms": 32
+        },
+        {
+          "line": 129,
+          "time_ms": 43507,
+          "backlog_ms": 0
+        },
+        {
+          "line": 130,
+          "time_ms": 45577,
+          "backlog_ms": 0
+        },
+        {
+          "line": 132,
+          "time_ms": 47587,
+          "backlog_ms": 0
+        },
+        {
+          "line": 133,
+          "time_ms": 49587,
+          "backlog_ms": 0
+        },
+        {
+          "line": 140,
+          "time_ms": 51587,
+          "backlog_ms": 32
+        },
+        {
+          "line": 143,
+          "time_ms": 53657,
+          "backlog_ms": 0
+        },
+        {
+          "line": 144,
+          "time_ms": 55727,
+          "backlog_ms": 32
+        },
+        {
+          "line": 147,
+          "time_ms": 57727,
+          "backlog_ms": 0
+        },
+        {
+          "line": 150,
+          "time_ms": 59797,
+          "backlog_ms": 0
+        },
+        {
+          "line": 152,
+          "time_ms": 61797,
+          "backlog_ms": 0
+        },
+        {
+          "line": 157,
+          "time_ms": 63797,
+          "backlog_ms": 0
+        },
+        {
+          "line": 159,
+          "time_ms": 65867,
+          "backlog_ms": 32
+        },
+        {
+          "line": 161,
+          "time_ms": 67877,
+          "backlog_ms": 32
+        },
+        {
+          "line": 170,
+          "time_ms": 70057,
+          "backlog_ms": 32
+        },
+        {
+          "line": 172,
+          "time_ms": 72067,
+          "backlog_ms": 0
+        },
+        {
+          "line": 173,
+          "time_ms": 74137,
+          "backlog_ms": 0
+        },
+        {
+          "line": 174,
+          "time_ms": 76137,
+          "backlog_ms": 0
+        },
+        {
+          "line": 180,
+          "time_ms": 78137,
+          "backlog_ms": 0
+        },
+        {
+          "line": 196,
+          "time_ms": 80147,
+          "backlog_ms": 0
+        },
+        {
+          "line": 199,
+          "time_ms": 82157,
+          "backlog_ms": 32
+        },
+        {
+          "line": 202,
+          "time_ms": 84157,
+          "backlog_ms": 0
+        },
+        {
+          "line": 221,
+          "time_ms": 86227,
+          "backlog_ms": 0
+        },
+        {
+          "line": 223,
+          "time_ms": 88297,
+          "backlog_ms": 0
+        },
+        {
+          "line": 226,
+          "time_ms": 90307,
+          "backlog_ms": 0
+        },
+        {
+          "line": 228,
+          "time_ms": 92307,
+          "backlog_ms": 0
+        },
+        {
+          "line": 233,
+          "time_ms": 94377,
+          "backlog_ms": 32
+        },
+        {
+          "line": 241,
+          "time_ms": 96377,
+          "backlog_ms": 0
+        },
+        {
+          "line": 246,
+          "time_ms": 98377,
+          "backlog_ms": 32
+        },
+        {
+          "line": 249,
+          "time_ms": 100377,
+          "backlog_ms": 0
+        },
+        {
+          "line": 252,
+          "time_ms": 102377,
+          "backlog_ms": 32
+        },
+        {
+          "line": 255,
+          "time_ms": 104377,
+          "backlog_ms": 0
+        },
+        {
+          "line": 256,
+          "time_ms": 106507,
+          "backlog_ms": 32
+        },
+        {
+          "line": 257,
+          "time_ms": 108517,
+          "backlog_ms": 32
+        },
+        {
+          "line": 258,
+          "time_ms": 110517,
+          "backlog_ms": 0
+        },
+        {
+          "line": 271,
+          "time_ms": 112587,
+          "backlog_ms": 32
+        },
+        {
+          "line": 280,
+          "time_ms": 114657,
+          "backlog_ms": 0
+        },
+        {
+          "line": 287,
+          "time_ms": 116727,
+          "backlog_ms": 0
+        },
+        {
+          "line": 293,
+          "time_ms": 118817,
+          "backlog_ms": 32
+        },
+        {
+          "line": 296,
+          "time_ms": 120827,
+          "backlog_ms": 0
+        },
+        {
+          "line": 304,
+          "time_ms": 122887,
+          "backlog_ms": 32
+        },
+        {
+          "line": 307,
+          "time_ms": 124897,
+          "backlog_ms": 0
+        },
+        {
+          "line": 312,
+          "time_ms": 126897,
+          "backlog_ms": 0
+        },
+        {
+          "line": 314,
+          "time_ms": 128907,
+          "backlog_ms": 0
+        },
+        {
+          "line": 316,
+          "time_ms": 130907,
+          "backlog_ms": 0
+        },
+        {
+          "line": 317,
+          "time_ms": 132907,
+          "backlog_ms": 32
+        },
+        {
+          "line": 326,
+          "time_ms": 134907,
+          "backlog_ms": 0
+        },
+        {
+          "line": 329,
+          "time_ms": 136907,
+          "backlog_ms": 32
+        }
+      ]
+    }
+  },
+  "physical_latency": {
+    "source": "Latencia!D6:D20, C10 M26 / 10 LLM y RAG!E304:E332 (reported analysis of original attached log); cross-confirmed architecture in C11 M1",
+    "n_llm_responses": 1,
+    "n_audio_requests": 3,
+    "audio_content_ms": 3496,
+    "server_rx_ms": 2515,
+    "asr_inclusive_ms": 1787,
+    "whisper_ms": 1780,
+    "normalization_ms": 1.887,
+    "router_ms": 36.332,
+    "orchestrator_inclusive_ms": 14464,
+    "qwen_observed_ms": 14463,
+    "qwen_ttft_ms": 12236,
+    "qwen_tokens_per_s": 4.49,
+    "local_output_ms": 0.346,
+    "audio_end_to_text_ms": 16290,
+    "audio_start_to_text_ms": 18805,
+    "qwen_share_post_audio": 0.8878453038674033,
+    "ttft_share_post_audio": 0.7511356660527931,
+    "whisper_rtf": 0.5091533180778032,
+    "limitations": "One successful first LLM request; next two routed CLARIFICATION before Qwen. End is server local text, not WebSocket response or audible M5. TTFT is within Qwen; nested timings not additive; partial context initialization observed at first request."
+  },
+  "loopback_latency": {
+    "source": "Latencia!C6:C20, C10 M19 / 10 LLM y RAG!E236:E244 (pasted execution report)",
+    "audio_content_ms": 3592,
+    "server_rx_ms": 18.974,
+    "asr_inclusive_ms": 1770.272,
+    "whisper_ms": 1765.987,
+    "router_ms": 0.444,
+    "orchestrator_ms": 14167.188,
+    "qwen_observed_ms": 14166.596,
+    "qwen_ttft_ms": 11934.434,
+    "qwen_tokens_per_s": 4.487,
+    "audio_end_to_text_ms": 15938.949,
+    "audio_start_to_text_ms": 15957.923,
+    "limitations": "Prerecorded WAV sent rapidly; not physical capture duration, not a controlled paired comparison against physical trial."
+  },
+  "qwen_exploratory": {
+    "source": "C09 M225 / 09 AtomS3!E1957:E1962 (pasted execution report)",
+    "model": "Qwen2.5-1.5B-Instruct Q4_K_M",
+    "llama_cpp": "b4514/ec7f3ac9ab33e46b136eb5ab6a76c4d81f57c7f1",
+    "gguf_bytes": 1117320736,
+    "context_tokens": 2048,
+    "threads": 4,
+    "max_response_tokens": 96,
+    "questions_per_configuration": 3,
+    "warmup": false,
+    "fixed_frequencies": false,
+    "conditions": [
+      {
+        "name": "CPU standalone",
+        "load_s": 2.13,
+        "first_ttft_s": 7.96,
+        "subsequent_ttft_s": [
+          7.4,
+          7.69
+        ],
+        "tokens_s": [
+          4.35,
+          4.48
+        ],
+        "peak_rss_gib": 1.15,
+        "total_3_questions_inc_load_s": 45.97
+      },
+      {
+        "name": "CUDA without Whisper",
+        "load_s": 3.86,
+        "first_ttft_s": 5.13,
+        "subsequent_ttft_s": [
+          0.2,
+          0.2
+        ],
+        "tokens_s": [
+          27.03,
+          31.21
+        ],
+        "peak_rss_gib": 2.11,
+        "total_3_questions_inc_load_s": 12.79,
+        "gpu_layers": "29/29"
+      },
+      {
+        "name": "CPU with CUDA Whisper resident",
+        "load_s": 3.39,
+        "first_ttft_s": 8.2,
+        "subsequent_ttft_s": [
+          7.77,
+          7.87
+        ],
+        "tokens_s": [
+          4.42,
+          4.51
+        ],
+        "peak_rss_gib": 1.15,
+        "total_3_questions_inc_load_s": 48.29
+      }
+    ],
+    "standalone_total_speedup_cpu_over_cuda": 3.5942142298670836,
+    "whisper_before_after_qwen_ms": [
+      1583,
+      1747
+    ],
+    "cuda_coresident_outcome": "Allocation errors including partial offload/mmap/unified memory attempts; not proof nominal RAM alone caused failure. CPU Qwen co-residency verified, not concurrent inference."
+  },
+  "tts_threads": {
+    "source": "C11 M20 / 11 TTS!E297:E335; reported analysis of uploaded benchmark",
+    "measured_syntheses_total": 105,
+    "warmups": 7,
+    "summary_configurations": 6,
+    "conditions": [
+      {
+        "config": "Automatic",
+        "median_ms": 517,
+        "cpu_percent": 537,
+        "max_rtf": 0.192
+      },
+      {
+        "config": "1 thread",
+        "median_ms": 1550,
+        "cpu_percent": 99,
+        "max_rtf": 0.548
+      },
+      {
+        "config": "2 threads",
+        "median_ms": 892,
+        "cpu_percent": 193,
+        "max_rtf": 0.307
+      },
+      {
+        "config": "2 threads no spin",
+        "median_ms": 918,
+        "cpu_percent": 181,
+        "max_rtf": 0.311
+      },
+      {
+        "config": "3 threads no spin",
+        "median_ms": 682,
+        "cpu_percent": 247,
+        "max_rtf": 0.235
+      },
+      {
+        "config": "4 threads",
+        "median_ms": 538,
+        "cpu_percent": 369,
+        "max_rtf": 0.187
+      }
+    ],
+    "selected_cpu_reduction_fraction": 0.6629422718808193,
+    "selected_latency_increase_fraction": 0.7756286266924566,
+    "selected_vs_2threads_cpu_reduction": 0.06217616580310881,
+    "selected_vs_2threads_latency_increase": 0.029147982062780242,
+    "limitations": "105 and 7 are source summary counts; summary includes 6 configuration rows, omitted seventh not reconstructed. 100% CPU=one logical core. No whole-system energy measurements. No co-residency stress."
+  },
+  "tts_ipc": {
+    "source": "C11 M31 / 11 TTS!E452:E457 (pasted execution report)",
+    "engine": "Piper 1.8.0, ONNX Runtime1.20.1 CPU",
+    "voice": "es_MX-ald-medium",
+    "client_python": "3.8",
+    "worker_python": "3.11",
+    "threads": 2,
+    "mode": "ORT_SEQUENTIAL; intra/inter spin disabled",
+    "length_scale": 0.8,
+    "load_ms": 3532,
+    "first_synthesis_no_warmup_ms": 780,
+    "client_first_pcm_ms": 786,
+    "validated_complete_ms": 788,
+    "frames": 49920,
+    "bytes": 99840,
+    "sample_rate": 22050,
+    "channels": 1,
+    "signed_int_bits": 16,
+    "chunks": 2,
+    "audio_seconds_from_frames": 2.2639455782312927,
+    "rtf_derived": 0.34453124999999996,
+    "reported_rtf": 0.345,
+    "cpu_percent": 174.3,
+    "engine_rss_mib": 188.8,
+    "supervisor_rss_mib": 25.5,
+    "client_full_minus_engine_ms": 8,
+    "python38_suite_pass": 658,
+    "python311_tts_suite_pass": 38,
+    "limitations": "IPC tested offline with network blocked for diagnostic child; not WS or playback. Later M34 review required BEGIN/END completeness, socket error classification, test isolation; no subsequent closeout in workbook."
+  },
+  "provenance_warning": {
+    "physical_and_thread_tables": "C10 M26 and C11 M20 are source conversation analytical reports referencing uploads not embedded in 34 TXT; values are still supplied historical records, not newly rerun. Distinguish from original raw TXT and pasted Codex reports."
+  }
+}

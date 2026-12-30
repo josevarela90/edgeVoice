@@ -1,0 +1,14 @@
+Métrica,Unidad,Medium Q5_0,Turbo Q5_0,Diferencia,Interpretación
+Tamaño del conjunto,audios,57,57,0,Mismos audios y referencias en ambas evaluaciones.
+Intenciones correctas,aciertos,45,48,3,Turbo ganó cinco muestras y perdió dos.
+Tasa de intención,porcentaje,0.7894736842105263,0.8421052631578947,5.263157894736836,La diferencia se expresa en puntos porcentuales.
+Acciones verbales,aciertos,42,43,1,La validación exigía una forma verbal estricta.
+Objetos,aciertos,55,55,0,Ambos identificaron la misma cantidad de objetos.
+Frases estrictas,aciertos,32,31,-1,Se conservaron diferencias de ortografía y forma verbal.
+Mediana de inferencia,ms,1118.074,1594.859,476.78499999999985,Se seleccionó Turbo por el resultado de intención.
+Percentil 95,ms,1183.672,1617.772,434.0999999999999,Método del rango más próximo.
+Mínimo,ms,1019.617,1555.583,535.9660000000001,Tiempo de inferencia más bajo observado.
+Máximo,ms,1226.014,1628.538,402.5240000000001,Tiempo de inferencia más alto observado.
+Mediana del RTF,razón,0.3312,0.4714,0.1402,Un valor inferior a 1 indica procesamiento más rápido que el audio.
+RSS máximo,MiB,1917.33,1826.99,-90.33999999999992,Memoria residente máxima del proceso.
+MemAvailable mínimo,MiB,3682.16,3744.13,61.970000000000255,Menor disponibilidad de memoria observada.

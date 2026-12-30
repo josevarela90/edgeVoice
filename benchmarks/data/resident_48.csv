@@ -1,0 +1,49 @@
+mode,round,index,audio_ms,wall_ms,encode_ms,reference,hypothesis,word_edits,reference_words,char_edits,reference_chars,wer,cer,rtf,source
+AUTO,1,1,2534,137.929,103.137,"Hola, ¿cómo estás?",Hola como estás,1,3,1,15,0.3333333333333333,0.06666666666666667,0.054431333859510656,AUTO y MMQ!A6:K6; C07 m125
+AUTO,1,2,2726,175.359,103.844,Enciende la luz de la sala.,enciente la luz de la sala,1,6,1,26,0.16666666666666666,0.038461538461538464,0.0643283198826119,AUTO y MMQ!A7:K7; C07 m125
+AUTO,1,3,2982,185.032,103.652,Apaga todas las luces de la casa.,Apaga todas las luces de la casa,0,7,0,32,0.0,0.0,0.062049631120053655,AUTO y MMQ!A8:K8; C07 m125
+AUTO,1,4,3334,165.73,103.777,Sube el volumen al cincuenta por ciento.,suba el volumen al 50%,4,7,21,39,0.5714285714285714,0.5384615384615384,0.049709058188362326,AUTO y MMQ!A9:K9; C07 m125
+AUTO,1,5,2950,162.398,103.563,¿Qué hora es en este momento?,Qué hora es en este momento?,0,6,0,27,0.0,0.0,0.05505016949152542,AUTO y MMQ!A10:K10; C07 m125
+AUTO,1,6,3558,160.538,103.365,Pon la temperatura en veintidós grados.,Pon la temperatura en 22 grados,1,6,9,38,0.16666666666666666,0.23684210526315788,0.04512029229904441,AUTO y MMQ!A11:K11; C07 m125
+AUTO,1,7,3910,189.986,103.257,Quiero escuchar música mientras preparo el desayuno.,Quiere escuchar música mientras preparo el desayuno.,1,7,1,51,0.14285714285714285,0.0196078431372549,0.048589769820971865,AUTO y MMQ!A12:K12; C07 m125
+AUTO,1,8,4678,188.843,103.81,Esta es una prueba de reconocimiento de voz en español.,Esta es una prueba de reconocimiento de voz en español.,0,10,0,54,0.0,0.0,0.04036831979478409,AUTO y MMQ!A13:K13; C07 m125
+AUTO,2,1,2534,138.716,103.363,"Hola, ¿cómo estás?",Hola como estás,1,3,1,15,0.3333333333333333,0.06666666666666667,0.05474191002367798,AUTO y MMQ!A14:K14; C07 m125
+AUTO,2,2,2726,162.312,103.986,Enciende la luz de la sala.,enciente la luz de la sala,1,6,1,26,0.16666666666666666,0.038461538461538464,0.0595421863536317,AUTO y MMQ!A15:K15; C07 m125
+AUTO,2,3,2982,168.627,103.315,Apaga todas las luces de la casa.,Apaga todas las luces de la casa,0,7,0,32,0.0,0.0,0.05654828973843059,AUTO y MMQ!A16:K16; C07 m125
+AUTO,2,4,3334,161.621,103.817,Sube el volumen al cincuenta por ciento.,suba el volumen al 50%,4,7,21,39,0.5714285714285714,0.5384615384615384,0.04847660467906419,AUTO y MMQ!A17:K17; C07 m125
+AUTO,2,5,2950,157.061,103.585,¿Qué hora es en este momento?,Qué hora es en este momento?,0,6,0,27,0.0,0.0,0.05324101694915254,AUTO y MMQ!A18:K18; C07 m125
+AUTO,2,6,3558,157.619,103.881,Pon la temperatura en veintidós grados.,Pon la temperatura en 22 grados,1,6,9,38,0.16666666666666666,0.23684210526315788,0.044299887577290614,AUTO y MMQ!A19:K19; C07 m125
+AUTO,2,7,3910,193.442,103.219,Quiero escuchar música mientras preparo el desayuno.,Quiere escuchar música mientras preparo el desayuno.,1,7,1,51,0.14285714285714285,0.0196078431372549,0.04947365728900256,AUTO y MMQ!A20:K20; C07 m125
+AUTO,2,8,4678,186.271,103.483,Esta es una prueba de reconocimiento de voz en español.,Esta es una prueba de reconocimiento de voz en español.,0,10,0,54,0.0,0.0,0.03981851218469431,AUTO y MMQ!A21:K21; C07 m125
+AUTO,3,1,2534,138.077,103.348,"Hola, ¿cómo estás?",Hola como estás,1,3,1,15,0.3333333333333333,0.06666666666666667,0.05448973954222573,AUTO y MMQ!A22:K22; C07 m125
+AUTO,3,2,2726,164.342,103.803,Enciende la luz de la sala.,enciente la luz de la sala,1,6,1,26,0.16666666666666666,0.038461538461538464,0.06028686720469553,AUTO y MMQ!A23:K23; C07 m125
+AUTO,3,3,2982,167.658,103.205,Apaga todas las luces de la casa.,Apaga todas las luces de la casa,0,7,0,32,0.0,0.0,0.056223340040241446,AUTO y MMQ!A24:K24; C07 m125
+AUTO,3,4,3334,161.92,103.742,Sube el volumen al cincuenta por ciento.,suba el volumen al 50%,4,7,21,39,0.5714285714285714,0.5384615384615384,0.04856628674265147,AUTO y MMQ!A25:K25; C07 m125
+AUTO,3,5,2950,157.332,103.648,¿Qué hora es en este momento?,Qué hora es en este momento?,0,6,0,27,0.0,0.0,0.0533328813559322,AUTO y MMQ!A26:K26; C07 m125
+AUTO,3,6,3558,159.068,103.289,Pon la temperatura en veintidós grados.,Pon la temperatura en 22 grados,1,6,9,38,0.16666666666666666,0.23684210526315788,0.0447071388420461,AUTO y MMQ!A27:K27; C07 m125
+AUTO,3,7,3910,187.102,103.188,Quiero escuchar música mientras preparo el desayuno.,Quiere escuchar música mientras preparo el desayuno.,1,7,1,51,0.14285714285714285,0.0196078431372549,0.04785217391304348,AUTO y MMQ!A28:K28; C07 m125
+AUTO,3,8,4678,183.804,103.352,Esta es una prueba de reconocimiento de voz en español.,Esta es una prueba de reconocimiento de voz en español.,0,10,0,54,0.0,0.0,0.03929115006412997,AUTO y MMQ!A29:K29; C07 m125
+MMQ,1,1,2534,152.013,115.582,"Hola, ¿cómo estás?",Hola como estás,1,3,1,15,0.3333333333333333,0.06666666666666667,0.05998934490923442,AUTO y MMQ!A30:K30; C07 m125
+MMQ,1,2,2726,191.12,115.661,Enciende la luz de la sala.,enciende la luz de la sala,0,6,0,26,0.0,0.0,0.07011005135730007,AUTO y MMQ!A31:K31; C07 m125
+MMQ,1,3,2982,197.538,115.558,Apaga todas las luces de la casa.,Apaga todas las luces de la casa,0,7,0,32,0.0,0.0,0.06624346076458752,AUTO y MMQ!A32:K32; C07 m125
+MMQ,1,4,3334,178.437,115.698,Sube el volumen al cincuenta por ciento.,suba el volumen al 50%,4,7,21,39,0.5714285714285714,0.5384615384615384,0.05352039592081584,AUTO y MMQ!A33:K33; C07 m125
+MMQ,1,5,2950,178.385,115.997,¿Qué hora es en este momento?,Qué hora es en este momento?,0,6,0,27,0.0,0.0,0.060469491525423726,AUTO y MMQ!A34:K34; C07 m125
+MMQ,1,6,3558,184.115,115.608,Pon la temperatura en veintidós grados.,Pon la temperatura en 22 grados.,1,6,9,38,0.16666666666666666,0.23684210526315788,0.05174676784710512,AUTO y MMQ!A35:K35; C07 m125
+MMQ,1,7,3910,206.282,115.621,Quiero escuchar música mientras preparo el desayuno.,Quieres escuchar música mientras preparo el desayuno,1,7,2,51,0.14285714285714285,0.0392156862745098,0.05275754475703325,AUTO y MMQ!A36:K36; C07 m125
+MMQ,1,8,4678,206.782,115.464,Esta es una prueba de reconocimiento de voz en español.,Esta es una prueba de reconocimiento de voz en español.,0,10,0,54,0.0,0.0,0.04420307823856349,AUTO y MMQ!A37:K37; C07 m125
+MMQ,2,1,2534,149.161,115.705,"Hola, ¿cómo estás?",Hola como estás,1,3,1,15,0.3333333333333333,0.06666666666666667,0.05886385161799527,AUTO y MMQ!A38:K38; C07 m125
+MMQ,2,2,2726,183.706,115.647,Enciende la luz de la sala.,enciende la luz de la sala,0,6,0,26,0.0,0.0,0.06739031548055759,AUTO y MMQ!A39:K39; C07 m125
+MMQ,2,3,2982,185.163,115.697,Apaga todas las luces de la casa.,Apaga todas las luces de la casa,0,7,0,32,0.0,0.0,0.06209356136820926,AUTO y MMQ!A40:K40; C07 m125
+MMQ,2,4,3334,182.248,115.761,Sube el volumen al cincuenta por ciento.,suba el volumen al 50%,4,7,21,39,0.5714285714285714,0.5384615384615384,0.05466346730653869,AUTO y MMQ!A41:K41; C07 m125
+MMQ,2,5,2950,176.851,115.847,¿Qué hora es en este momento?,Qué hora es en este momento?,0,6,0,27,0.0,0.0,0.059949491525423726,AUTO y MMQ!A42:K42; C07 m125
+MMQ,2,6,3558,176.804,115.821,Pon la temperatura en veintidós grados.,Pon la temperatura en 22 grados.,1,6,9,38,0.16666666666666666,0.23684210526315788,0.04969196177627881,AUTO y MMQ!A43:K43; C07 m125
+MMQ,2,7,3910,202.769,115.322,Quiero escuchar música mientras preparo el desayuno.,Quieres escuchar música mientras preparo el desayuno,1,7,2,51,0.14285714285714285,0.0392156862745098,0.05185907928388747,AUTO y MMQ!A44:K44; C07 m125
+MMQ,2,8,4678,206.322,115.826,Esta es una prueba de reconocimiento de voz en español.,Esta es una prueba de reconocimiento de voz en español.,0,10,0,54,0.0,0.0,0.04410474561778538,AUTO y MMQ!A45:K45; C07 m125
+MMQ,3,1,2534,149.778,115.851,"Hola, ¿cómo estás?",Hola como estás,1,3,1,15,0.3333333333333333,0.06666666666666667,0.059107340173638515,AUTO y MMQ!A46:K46; C07 m125
+MMQ,3,2,2726,176.686,115.598,Enciende la luz de la sala.,enciende la luz de la sala,0,6,0,26,0.0,0.0,0.06481511371973588,AUTO y MMQ!A47:K47; C07 m125
+MMQ,3,3,2982,181.346,115.928,Apaga todas las luces de la casa.,Apaga todas las luces de la casa,0,7,0,32,0.0,0.0,0.060813547954393025,AUTO y MMQ!A48:K48; C07 m125
+MMQ,3,4,3334,181.078,115.835,Sube el volumen al cincuenta por ciento.,suba el volumen al 50%,4,7,21,39,0.5714285714285714,0.5384615384615384,0.0543125374925015,AUTO y MMQ!A49:K49; C07 m125
+MMQ,3,5,2950,168.876,115.188,¿Qué hora es en este momento?,Qué hora es en este momento?,0,6,0,27,0.0,0.0,0.05724610169491526,AUTO y MMQ!A50:K50; C07 m125
+MMQ,3,6,3558,177.735,115.662,Pon la temperatura en veintidós grados.,Pon la temperatura en 22 grados.,1,6,9,38,0.16666666666666666,0.23684210526315788,0.04995362563237774,AUTO y MMQ!A51:K51; C07 m125
+MMQ,3,7,3910,204.635,115.671,Quiero escuchar música mientras preparo el desayuno.,Quieres escuchar música mientras preparo el desayuno,1,7,2,51,0.14285714285714285,0.0392156862745098,0.05233631713554987,AUTO y MMQ!A52:K52; C07 m125
+MMQ,3,8,4678,198.255,116.12,Esta es una prueba de reconocimiento de voz en español.,Esta es una prueba de reconocimiento de voz en español.,0,10,0,54,0.0,0.0,0.042380290722530994,AUTO y MMQ!A53:K53; C07 m125

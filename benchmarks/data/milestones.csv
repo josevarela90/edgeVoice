@@ -1,0 +1,11 @@
+Chat,Mensaje,Hito,Cambio,Pruebas,Commit,Mensaje de Git
+C08,27,1,Clasificador de cuatro rutas,212,cc4deab08489fbf8f2669efcea33bc6168cca024,Add deterministic intent router with four routes
+C08,37,2,Orquestador asíncrono,248,00ec2cdc04160a012866953470b44513bd3dc1d0,Add asynchronous request orchestrator with route dispatch
+C08,47,3,Integración con reconocimiento de voz,282,594e2ca7db616466c6e0c6b8559e25c83c7b2e53,Integrate ASR intent routing and orchestration pipeline
+C08,59,3.1,Prefijo de activación y consultas matemáticas,296,4cec6ce46fc995afeeb7e42fa48baf7cb5475998,Handle abbreviated ESP wake prefix and math query routing
+C08,69,4,Análisis de órdenes y catálogo local,376,e30851c92a34147d7c9da2ac53f542872613a758,Add local device intent parsing and registry resolution
+C08,79,4.1,Servicio local dentro del flujo de voz,384,96d9ea5801ddd80c7acaf70e3f930641d60c50ec,Integrate local device service into ASR pipeline
+C08,95,5A,Contratos del protocolo USB v1,449,6ba50073d1c1e28f9af4322667411497ac3079e1,Add validated USB gateway protocol v1 contracts
+C08,105,5B,Transporte USB y ciclo de conexión,516,cab96a0c122f8fbee5dff1bb2a58b0ddad847722,Add standalone USB gateway transport with lifecycle safeguards
+C10,21,PERF-01,Medición por solicitud,608,ce006a773d7b737fb0bf324d5e0d3025bce93293,Add per-request performance tracing for voice pipeline
+C10,31,ROUTER-01,Aritmética y conocimiento general,620,5126def333bcae6b74c73e51574c2f480c1a42d5,Fix bounded arithmetic and knowledge intent routing

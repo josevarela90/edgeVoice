@@ -1,0 +1,5 @@
+{
+  "whisper":"whisper-cli","whisper_model":"private/ggml-large-v3-turbo-q5_0.bin",
+  "llama":"llama-cli","llama_model":"private/qwen2.5-1.5b-instruct-q4_k_m.gguf",
+  "piper":"piper","piper_model":"private/es_MX-ald-medium.onnx"
+}

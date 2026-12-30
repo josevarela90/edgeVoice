@@ -1,0 +1,16 @@
+Etapa,Alcance,Bucle local ms,CoreS3 ms,Lectura
+Recepción,Transporte,18.974,2515,Se recibió audio ya grabado en bucle local. El equipo físico transmitió durante la captura.
+Contenido de audio,Duración,3592,3496,"Duración de la grabación, incluida la parte previa a la activación."
+ASR completo,Reconocimiento,1770.272,1787,Incluye la ejecución de Whisper.
+Whisper,Motor ASR,1765.987,1780,Medición interna de reconocimiento.
+Normalización,Texto,0.241,1.887,Preparación del texto para el router.
+Router,Intención,0.444,36.332,Clasificación de la consulta.
+Orquestador,Tiempo inclusivo,14167.188,14464,Incluye la llamada al servicio de lenguaje.
+Servicio,Tiempo inclusivo,14167.075,,El tiempo del servicio está dentro del orquestador.
+Coordinación exclusiva,Orquestador,0.113,,Excluye la ejecución del servicio.
+Qwen observado,Tiempo inclusivo,14166.596,14463,Medición de la llamada al modelo desde Python.
+Qwen interno,Motor LLM,14164.306,,Medición interna de generación.
+Primer token de Qwen,TTFT,11934.434,12236,Tiempo hasta que se obtuvo el primer token.
+Salida local,Texto,0.227,0.346,Entrega de la respuesta textual.
+Desde audio_start,Total,15957.923,18805,Tiempo desde que empezó la recepción hasta la respuesta textual.
+Desde audio_end,Total,15938.949,16290,Tiempo desde el fin de audio. No incluye síntesis ni reproducción.
